@@ -1,13 +1,14 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Eduardo Livi Pedruzzi</h1>
+<h1 align="center">Hey, I'm Eduardo Livi Pedruzzi</h1>
 
 
-<img src="[https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif](https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif)" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 Creative Full-Stack Engineer blending design, AI, and technology to create intelligent, human-like interfaces.   🧠 Passionate about next-gen UI, AI tools, and 3D motion experiences.   🛠 Building products that merge functionality, storytelling, and visual experience.   🎯 Founder of Pixatlas, Genova, and Lernova — empowering innovation through tech.
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 
-## 🛠️ Languages & Tools
+##  About Me
+- I'm a Full-Stack Developer with a primary focus on building modern, responsive interfaces with React. Alongside front-end development, I have a solid programming foundation in Java, Python, and C, as well as hands-on knowledge of Node.js and SQL databases. I enjoy connecting clean, intuitive user experiences with well-structured back-end logic to build complete and efficient applications.
+
+
+##  Languages & Tools
 
 > ## Programming Languages
 <p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" />  
@@ -28,7 +29,7 @@
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
 
-## 🔗 Connect with Me
+##  Connect with Me
 <p align="center"><a href="[[https://www.linkedin.com/in/himanshu-bisai-74557a254](https://www.linkedin.com/in/eduardo-livi-developer?utm_source=share_via&utm_content=profile&utm_medium=member_android)](https://www.linkedin.com/in/eduardo-livi-developer?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:edulpbs@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <picture>
